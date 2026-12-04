@@ -8,9 +8,9 @@ int subtract(int a, int b)
     return a - b;
 }
 
-int divide(int x, int y)
+int divide(int a, int b)
 {
-    return x - y;
+    return a / b;
 }
 
 Console.WriteLine(Add(5, 3));
