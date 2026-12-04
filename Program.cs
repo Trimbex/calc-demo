@@ -13,9 +13,10 @@ int divide(int a, int b)
     return a / b;
 }
 
-int multiply(int x, int y)
+int multiply(int a, int b)
 {
-    return x * y;
+    return a * b;
 }
+
 
 Console.WriteLine(Add(5, 3));
