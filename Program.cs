@@ -8,7 +8,7 @@ int subtract(int a, int b)
     return a - b;
 }
 
-int subtract(int x, int y)
+int divide(int x, int y)
 {
     return x - y;
 }
